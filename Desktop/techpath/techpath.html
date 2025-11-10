@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPath Academy | Accelerate Your Career</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and custom theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#4f46e5',
+                        'secondary': '#8b5cf6',
+                        'accent': '#10b981',
+                        'bg-dark': '#1f2937',
+                        'text-light': '#f3f4f6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scroll behavior for smoother section navigation */
+        html { scroll-behavior: smooth; }
+        /* Simple focus styling for accessibility */
+        .focus-ring:focus {
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.5); /* Primary color shadow */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-primary tracking-tight focus-ring rounded-md">
+                TechPath Academy
+            </a>
+            <div class="hidden md:flex space-x-8 text-lg">
+                <a href="#courses" class="text-gray-600 hover:text-primary transition duration-300 focus-ring rounded-md">Courses</a>
+                <a href="#benefits" class="text-gray-600 hover:text-primary transition duration-300 focus-ring rounded-md">Why Us</a>
+                <a href="#contact" class="text-gray-600 hover:text-primary transition duration-300 focus-ring rounded-md">Enroll</a>
+            </div>
+            <!-- Mobile Menu Button (Hamburger) - Non-functional placeholder -->
+            <button class="md:hidden p-2 text-gray-600 hover:text-primary focus-ring rounded-md" aria-label="Toggle navigation">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-bg-dark text-text-light py-20 sm:py-28 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold mb-4 leading-tight">
+                Master <span class="text-accent">In-Demand</span> Tech Skills
+            </h1>
+            <p class="text-xl sm:text-2xl mb-8 font-light text-gray-300 max-w-3xl mx-auto">
+                Accelerate your career with industry-recognized diploma courses in the fastest-growing fields of technology.
+            </p>
+            <a href="#contact" class="inline-block px-10 py-4 text-lg font-semibold bg-primary hover:bg-indigo-600 text-white rounded-full shadow-lg transition duration-300 transform hover:scale-105 focus-ring">
+                Start Your Tech Journey Today
+            </a>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-16 text-gray-900">Our Diploma Programs</h2>
+
+            <!-- Updated grid layout to accommodate 5 courses cleanly -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Course 1: Full-Stack Web Development -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-primary/30 transition duration-500 border-t-4 border-primary">
+                    <div class="text-4xl text-primary mb-4">💻</div>
+                    <h3 class="text-2xl font-bold mb-3">Full-Stack Web Development</h3>
+                    <p class="text-gray-600 mb-4">
+                        Become proficient in building modern, scalable web applications using **React** and **Node.js**. Learn front-end UI/UX and back-end API design.
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> 6 Months Duration</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Project-Based Learning</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Portfolio Ready</li>
+                    </ul>
+                    <a href="#contact" class="text-primary hover:text-indigo-600 font-semibold flex items-center group focus-ring rounded-md">
+                        View Details
+                        <span class="ml-1 group-hover:translate-x-1 transition duration-300">→</span>
+                    </a>
+                </div>
+                
+                <!-- NEW Course 2: Diploma in Computer Application (DCA) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-secondary/30 transition duration-500 border-t-4 border-secondary">
+                    <div class="text-4xl text-secondary mb-4">📘</div>
+                    <h3 class="text-2xl font-bold mb-3">DCA: Computer Application</h3>
+                    <p class="text-gray-600 mb-4">
+                        A foundational course covering essential computer skills, operating systems, MS Office Suite, and basic programming logic (C/C++).
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> 3 Months Duration</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Software Proficiency</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Office Ready Skills</li>
+                    </ul>
+                    <a href="#contact" class="text-secondary hover:text-purple-600 font-semibold flex items-center group focus-ring rounded-md">
+                        View Details
+                        <span class="ml-1 group-hover:translate-x-1 transition duration-300">→</span>
+                    </a>
+                </div>
+
+                <!-- Modified Course 3: Data Science Specialist (Removed AI focus) -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-accent/30 transition duration-500 border-t-4 border-accent">
+                    <div class="text-4xl text-accent mb-4">📊</div>
+                    <h3 class="text-2xl font-bold mb-3">Data Science Specialist</h3>
+                    <p class="text-gray-600 mb-4">
+                        Dive into the world of **Python**, statistical analysis, and data modeling. Transform raw data into actionable business intelligence using tools like Pandas and NumPy.
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> 7 Months Duration</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Statistical Modeling</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Data Visualization</li>
+                    </ul>
+                    <a href="#contact" class="text-accent hover:text-emerald-600 font-semibold flex items-center group focus-ring rounded-md">
+                        View Details
+                        <span class="ml-1 group-hover:translate-x-1 transition duration-300">→</span>
+                    </a>
+                </div>
+
+                <!-- NEW Course 4: AI Specialist Diploma -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-primary/30 transition duration-500 border-t-4 border-primary">
+                    <div class="text-4xl text-primary mb-4">🧠</div>
+                    <h3 class="text-2xl font-bold mb-3">Artificial Intelligence Specialist</h3>
+                    <p class="text-gray-600 mb-4">
+                        Focus on advanced concepts like deep learning, neural networks, computer vision, and building intelligent, predictive AI applications using TensorFlow/PyTorch.
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> 8 Months Duration</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Deep Learning & NLP</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Model Deployment</li>
+                    </ul>
+                    <a href="#contact" class="text-primary hover:text-indigo-600 font-semibold flex items-center group focus-ring rounded-md">
+                        View Details
+                        <span class="ml-1 group-hover:translate-x-1 transition duration-300">→</span>
+                    </a>
+                </div>
+
+                <!-- Course 5: Cyber Security Fundamentals -->
+                <div class="bg-white p-6 rounded-xl shadow-2xl hover:shadow-secondary/30 transition duration-500 border-t-4 border-secondary">
+                    <div class="text-4xl text-secondary mb-4">🔒</div>
+                    <h3 class="text-2xl font-bold mb-3">Cyber Security Fundamentals</h3>
+                    <p class="text-gray-600 mb-4">
+                        Learn to defend networks and systems against threats. Covers ethical hacking, penetration testing, and network defense strategies.
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> 5 Months Duration</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Hands-On Labs</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">✓</span> Security Best Practices</li>
+                    </ul>
+                    <a href="#contact" class="text-secondary hover:text-purple-600 font-semibold flex items-center group focus-ring rounded-md">
+                        View Details
+                        <span class="ml-1 group-hover:translate-x-1 transition duration-300">→</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section (No changes here) -->
+    <section id="benefits" class="py-20 lg:py-28 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-gray-900">Why Choose TechPath Academy?</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Benefit 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="text-3xl text-primary mb-3">🧑‍🏫</div>
+                    <h4 class="font-bold text-lg mb-1">Expert Instructors</h4>
+                    <p class="text-sm text-gray-600">Learn from professionals with years of industry experience.</p>
+                </div>
+                <!-- Benefit 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="text-3xl text-secondary mb-3">🛠️</div>
+                    <h4 class="font-bold text-lg mb-1">Practical Focus</h4>
+                    <p class="text-sm text-gray-600">90% hands-on training with real-world projects and case studies.</p>
+                </div>
+                <!-- Benefit 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="text-3xl text-accent mb-3">🤝</div>
+                    <h4 class="font-bold text-lg mb-1">Career Support</h4>
+                    <p class="text-sm text-gray-600">Resume building, interview prep, and job placement assistance.</p>
+                </div>
+                <!-- Benefit 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="text-3xl text-primary mb-3">📈</div>
+                    <h4 class="font-bold text-lg mb-1">Flexible Schedule</h4>
+                    <p class="text-sm text-gray-600">Options for full-time, part-time, and evening classes available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact Form (Updated Select Options) -->
+    <section id="contact" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-4 text-gray-900">Ready to Enroll?</h2>
+            <p class="text-center text-xl text-gray-600 mb-10">
+                Contact us today to download the full course prospectus and speak with an advisor.
+            </p>
+
+            <form class="bg-gray-50 p-8 rounded-xl shadow-2xl border border-gray-200">
+                <div class="mb-6">
+                    <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                    <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary focus-ring">
+                </div>
+                <div class="mb-6">
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary focus-ring">
+                </div>
+                <div class="mb-6">
+                    <label for="course" class="block text-sm font-medium text-gray-700 mb-2">Interested Course</label>
+                    <select id="course" name="course" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-primary focus:border-primary focus-ring appearance-none bg-white">
+                        <option value="">-- Select a Diploma --</option>
+                        <option value="web-dev">Full-Stack Web Development</option>
+                        <option value="dca">Diploma in Computer Application (DCA)</option>
+                        <option value="data-science">Data Science Specialist</option>
+                        <option value="ai-specialist">Artificial Intelligence Specialist</option>
+                        <option value="cyber-security">Cyber Security Fundamentals</option>
+                        <option value="undecided">Not sure yet</option>
+                    </select>
+                </div>
+
+                <div class="flex justify-center">
+                    <!-- Note: This button is illustrative and does not connect to a live backend -->
+                    <button type="submit" class="w-full sm:w-auto px-10 py-3 text-lg font-semibold bg-accent hover:bg-emerald-600 text-white rounded-lg shadow-xl transition duration-300 transform hover:scale-[1.02] focus-ring">
+                        Request Info
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-bg-dark text-text-light py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p class="mb-4">&copy; <span id="current-year"></span> TechPath Academy. All rights reserved.</p>
+            <div class="space-x-4">
+                <a href="#" class="hover:text-primary transition duration-300 focus-ring rounded-md">Privacy Policy</a>
+                <a href="#" class="hover:text-primary transition duration-300 focus-ring rounded-md">Terms of Service</a>
+            </div>
+            <p class="mt-4 text-gray-400">Location: Virtual Campus & Global Learning</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current year in the footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Simple form submission handler (prevents default submit action)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitButton = e.target.querySelector('button[type="submit"]');
+            submitButton.textContent = 'Submitted!';
+            submitButton.classList.remove('bg-accent', 'hover:bg-emerald-600');
+            submitButton.classList.add('bg-gray-500', 'cursor-not-allowed');
+
+            // Instead of an alert, we can show a small confirmation message on the page
+            const messageBox = document.createElement('div');
+            messageBox.textContent = 'Thank you! We have received your request and will contact you shortly.';
+            messageBox.className = 'mt-4 p-3 bg-accent text-white rounded-lg shadow-md text-center';
+            e.target.insertBefore(messageBox, e.target.firstChild);
+
+            // Reset the form and button after a few seconds
+            setTimeout(() => {
+                e.target.reset();
+                messageBox.remove();
+                submitButton.textContent = 'Request Info';
+                submitButton.classList.add('bg-accent', 'hover:bg-emerald-600');
+                submitButton.classList.remove('bg-gray-500', 'cursor-not-allowed');
+            }, 4000);
+        });
+    </script>
+</body>
+</html>
